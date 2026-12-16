@@ -76,7 +76,7 @@ spec:
               Se esta gastando el presupuesto de error de pedidos 14.4 veces mas rapido de lo
               sostenible: a este ritmo se agota en menos de 2 dias. Cada minuto son pedidos
               (ventas) perdidos.
-            runbook_url: https://github.com/GeoNufio1404/Practicas-SA-B-201901444/blob/main/P10/docs/runbooks/PedidosPresupuestoQuemaRapida.md
+            runbook_url: https://github.com/GeoNufio1404/printhub/blob/main/docs/observabilidad/runbooks/PedidosPresupuestoQuemaRapida.md
         - alert: PedidosPresupuestoQuemaLenta
           expr: |
             # burn rate del presupuesto de error: ventanas 6h y 30m
@@ -93,7 +93,7 @@ spec:
               El presupuesto de error de pedidos se consume 6 veces mas rapido de lo
               sostenible: a este ritmo se agota en menos de 5 dias. No es una caida, es una
               degradacion que hay que corregir en horario laboral.
-            runbook_url: https://github.com/GeoNufio1404/Practicas-SA-B-201901444/blob/main/P10/docs/runbooks/PedidosPresupuestoQuemaLenta.md
+            runbook_url: https://github.com/GeoNufio1404/printhub/blob/main/docs/observabilidad/runbooks/PedidosPresupuestoQuemaLenta.md
 
     # ------------------------------------------------------------ SLO 2
     - name: slo-latencia.reglas
@@ -144,7 +144,7 @@ spec:
             description: >-
               El presupuesto de latencia se gasta 14.4 veces mas rapido de lo sostenible.
               Los usuarios perciben la aplicacion trabada y abandonan la compra.
-            runbook_url: https://github.com/GeoNufio1404/Practicas-SA-B-201901444/blob/main/P10/docs/runbooks/LatenciaPresupuestoQuemaRapida.md
+            runbook_url: https://github.com/GeoNufio1404/printhub/blob/main/docs/observabilidad/runbooks/LatenciaPresupuestoQuemaRapida.md
         - alert: LatenciaPresupuestoQuemaLenta
           expr: |
             # burn rate del presupuesto de error: ventanas 6h y 30m
@@ -161,4 +161,4 @@ spec:
               El presupuesto de latencia se consume 6 veces mas rapido de lo sostenible.
               Degradacion gradual (crecimiento de datos, recursos al limite): se corrige en
               horario laboral.
-            runbook_url: https://github.com/GeoNufio1404/Practicas-SA-B-201901444/blob/main/P10/docs/runbooks/LatenciaPresupuestoQuemaLenta.md
+            runbook_url: https://github.com/GeoNufio1404/printhub/blob/main/docs/observabilidad/runbooks/LatenciaPresupuestoQuemaLenta.md
